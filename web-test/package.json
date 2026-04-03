@@ -9,9 +9,9 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "vite": "^4.4.5"
+    "vite": "^5.4.21"
   },
   "dependencies": {
-    "jose": "^4.14.4"
+    "jose": "^4.15.5"
   }
 }
